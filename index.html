@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denge & Yaşam | Bütüncül Sağlık ve Wellness Platformu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,500..700;1,500..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌿</span>
+                <span>Denge & Yaşam</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#araclar">Sağlık Araçları</a>
+                <a href="#rehber">Yaşam Rehberi</a>
+                <a href="#nefes">Nefes Molası</a>
+                <a href="#aliskanliklar">Günlük Takip</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">Bütüncül Sağlıklı Yaşam</span>
+                <h1>Bedenini Besle, Zihnini Dinlendir, Hayatına Denge Kat.</h1>
+                <p>Bilimsel temelli beslenme önerileri, günlük su ve VKİ takip araçları, farkındalık egzersizleri ve sürdürülebilir yaşam alışkanlıklarıyla kendinin en sağlıklı versiyonuna adım at.</p>
+                <div class="hero-buttons">
+                    <a href="#araclar" class="btn btn-primary">Sağlık Araçlarını Kullan</a>
+                    <a href="#rehber" class="btn btn-secondary">Rehberi Keşfet</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>3 Temel Sütun</strong>
+                        <span>Beslenme, Hareket & Zihin</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>%100 Etkileşimli</strong>
+                        <span>Anlık Sağlık Hesaplayıcıları</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-stack">
+                    <div class="visual-card main-card">
+                        <div class="card-emoji">🥗</div>
+                        <h3>Günlük Denge Özeti</h3>
+                        <p>Küçük ama istikrarlı adımlar uzun vadeli sağlığın anahtarıdır.</p>
+                        <div class="mini-progress">
+                            <span>Hidrasyon Hedefi</span>
+                            <div class="bar"><div class="fill" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="mini-progress">
+                            <span>Farkındalık & Nefes</span>
+                            <div class="bar"><div class="fill coral" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İnteraktif Sağlık Araçları -->
+    <section id="araclar" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kişisel Takip</span>
+                <h2>İnteraktif Sağlık Araçları</h2>
+                <p>Vücut kitle indeksinizi hesaplayın ve kilonuza uygun günlük su tüketiminizi takip edin.</p>
+            </div>
+
+            <div class="tools-grid">
+                <!-- VKİ Hesaplayıcı -->
+                <div class="card tool-card">
+                    <div class="card-header">
+                        <span class="tool-icon">⚖️</span>
+                        <h3>Vücut Kitle İndeksi (VKİ)</h3>
+                    </div>
+                    <div class="form-group">
+                        <label for="heightInput">Boyunuz (cm): <strong id="heightVal">170</strong> cm</label>
+                        <input type="range" id="heightInput" min="130" max="220" value="170">
+                    </div>
+                    <div class="form-group">
+                        <label for="weightInput">Kilonuz (kg): <strong id="weightVal">68</strong> kg</label>
+                        <input type="range" id="weightInput" min="35" max="160" value="68">
+                    </div>
+                    <div class="bmi-result-box" id="bmiResultBox">
+                        <div class="bmi-score" id="bmiScore">23.5</div>
+                        <div class="bmi-status" id="bmiStatus">Normal Kilolu</div>
+                        <p class="bmi-advice" id="bmiAdvice">Harika! Dengeli beslenme ve düzenli hareket ile mevcut formunuzu koruyabilirsiniz.</p>
+                    </div>
+                </div>
+
+                <!-- Günlük Su Takipçisi -->
+                <div class="card tool-card">
+                    <div class="card-header">
+                        <span class="tool-icon">💧</span>
+                        <h3>Günlük Su Takipçisi</h3>
+                    </div>
+                    <p class="tool-desc">Kilonuza göre önerilen günlük hedef: <strong id="waterGoalLiters">2.4</strong> Litre (<span id="waterGoalGlasses">12</span> bardak)</p>
+                    
+                    <div class="water-visual">
+                        <div class="water-circle">
+                            <div class="water-wave" id="waterWave" style="height: 25%;"></div>
+                            <div class="water-text">
+                                <span id="drunkGlasses">3</span> / <span id="targetGlassesDisplay">12</span>
+                                <small>Bardak (200ml)</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="water-controls">
+                        <button class="btn btn-outline" id="removeWaterBtn">- 1 Bardak</button>
+                        <button class="btn btn-primary" id="addWaterBtn">+ 1 Bardak İçtim</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yaşam Rehberi -->
+    <section id="rehber" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Bilgi Kütüphanesi</span>
+                <h2>Sağlıklı Yaşam Rehberi</h2>
+                <p>Kategori seçerek günlük rutininize ekleyebileceğiniz uygulanabilir önerileri inceleyin.</p>
+            </div>
+
+            <div class="filter-tabs" id="filterTabs">
+                <button class="tab-btn active" data-filter="all">Tümü</button>
+                <button class="tab-btn" data-filter="beslenme">Beslenme</button>
+                <button class="tab-btn" data-filter="egzersiz">Egzersiz</button>
+                <button class="tab-btn" data-filter="zihin">Zihin & Uyku</button>
+            </div>
+
+            <div class="articles-grid" id="articlesGrid">
+                <!-- JS tarafından doldurulacak -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-7-8 Nefes Egzersizi -->
+    <section id="nefes" class="section bg-sage-dark text-white">
+        <div class="container breathing-container">
+            <div class="breathing-info">
+                <span class="section-tag light">Zihin Dinginliği</span>
+                <h2>4-7-8 Nefes Molası</h2>
+                <p>Stresi azaltmak, sinir sistemini dengelemek ve odaklanmayı artırmak için 1 dakikalık rehberli nefes egzersizine katılın.</p>
+                <ul class="breathing-steps">
+                    <li><strong>4 Saniye:</strong> Burundan derin ve sakin bir nefes alın.</li>
+                    <li><strong>7 Saniye:</strong> Nefesi ciğerlerinizde tutun.</li>
+                    <li><strong>8 Saniye:</strong> Ağızdan yavaşça tüm nefesi verin.</li>
+                </ul>
+                <button class="btn btn-coral" id="toggleBreathingBtn">Egzersizi Başlat</button>
+            </div>
+
+            <div class="breathing-visual">
+                <div class="breath-ring-outer">
+                    <div class="breath-circle" id="breathCircle">
+                        <span id="breathInstruction">Hazır</span>
+                        <small id="breathTimer">Başlamak için tıklayın</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Günlük Alışkanlık Takibi -->
+    <section id="aliskanliklar" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Rutin Oluşturucu</span>
+                <h2>Günlük Sağlıklı Alışkanlıklar</h2>
+                <p>Bugünkü hedeflerinizi işaretleyin veya kendi sağlıklı hedefinizi listeye ekleyin.</p>
+            </div>
+
+            <div class="habit-box card">
+                <div class="habit-progress-header">
+                    <span>Bugünkü İlerleme</span>
+                    <strong id="habitPercent">0%</strong>
+                </div>
+                <div class="habit-bar-bg">
+                    <div class="habit-bar-fill" id="habitBarFill" style="width: 0%;"></div>
+                </div>
+
+                <div class="add-habit-form">
+                    <input type="text" id="newHabitInput" placeholder="Yeni bir sağlıklı alışkanlık ekle (örn: 20 sayfa kitap oku)...">
+                    <button class="btn btn-primary" id="addHabitBtn">Ekle</button>
+                </div>
+
+                <ul class="habit-list" id="habitList">
+                    <!-- JS tarafından doldurulacak -->
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <a href="#" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span>Denge & Yaşam</span>
+                </a>
+                <p>Sağlıklı bir yaşam tarzı inşa etmeniz için tasarlanmış dijital rehberiniz.</p>
+            </div>
+            <div class="footer-note">
+                <p><strong>Not:</strong> Bu sitedeki bilgiler genel sağlıklı yaşam farkındalığı amaçlıdır; tıbbi tanı veya tedavi yerine geçmez.</p>
+                <p>&copy; 2026 Denge & Yaşam Platformu. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Makale Detay Modal -->
+    <div class="modal-overlay" id="articleModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModalBtn">&times;</button>
+            <span class="badge" id="modalCategory">Kategori</span>
+            <h2 id="modalTitle">Başlık</h2>
+            <div class="modal-meta" id="modalMeta">5 dk okuma</div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
